@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "API 专用代理",
+    "description": "托管本机 mihomo 核心，仅将指定 API 域名送入代理，支持自动测速、固定节点及可选 Nano 专属节点。在「设置 → API 代理」导入订阅和核心，不修改 Windows 系统代理。"
+  }
+}

@@ -7,3 +7,9 @@
 *.ico binary
 *.exe binary
 *.zip binary
+*.tgz binary
+*.pyd binary
+
+# Preserve the protected Python loader bytes from the audited package.
+lib/nanocore/host.py -text whitespace=trailing-space,space-before-tab,cr-at-eol
+lib/nanocore/pyarmor_runtime_000000/__init__.py -text whitespace=trailing-space,space-before-tab,cr-at-eol

@@ -1,0 +1,19 @@
+{
+  "version": "1.1.2",
+  "baseline": "hutaodog/dsh-api-proxy@f88867057077bb7a6bc2046cf43819f7a53ca792",
+  "javascriptProtection": "javascript-obfuscator",
+  "python": {
+    "python": "3.11",
+    "protection": "pyarmor",
+    "platform": "win32",
+    "arch": "x64"
+  },
+  "sourceSha256": {
+    "lib/index.js": "d4417377b4fedb4571b9222ed7429e863870b7ea126e9079ea00f53ba126f8c5",
+    "lib/client.js": "db1adda2de27bb3af33dee17b7345c91ba677221385d9a9e3d0e840658e7684f",
+    "lib/nanocore.js": "e359e4a4b513c4d5e85eda9fc74dc5700c1f6da50c7306951bb584047b6c01fa",
+    "lib/support.js": "56b67580f8904fcca2834a515bf7e1f2bb11b4f5e7879baf25bbc1ac1ce03826",
+    "lib/version.js": "39ce296fc472d8f5797b6a3c3e2e8686110d3a4a319aa047b3878f2498ebdd90",
+    "lib/nanocore/host.py": "ccc50b8d2b1935ae6bd05d9b8bec4eaac0dcbc899b0c7304301513caebeb6597"
+  }
+}

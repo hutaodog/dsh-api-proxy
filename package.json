@@ -1,6 +1,6 @@
 {
   "name": "dsh-api-proxy",
-  "version": "1.0.6",
+  "version": "1.1.2",
   "description": "DeepSeek Harness API 专用代理：导入 Clash 订阅，托管 mihomo 核心，只给指定 API 域名挂梯子。每次开启自动测速并连延迟最低的节点，可在设置里手动改选、开关免重启。可选接入机场「App 专属」节点：把厂商内核独立跑成本机上游，标准客户端握不上手的私有协议节点同样可用",
   "keywords": [
     "dsh",
@@ -31,14 +31,27 @@
     "./client": {
       "default": "./lib/client.js"
     },
-    "./package.json": "./package.json"
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locales/*.json",
+    "./locale/*": "./locales/*.json",
+    "./icon": "./assets/icon.svg"
   },
   "files": [
     "lib",
+    "!lib/**/__pycache__/**",
+    "!lib/**/*.pyc",
     "cordis.patch.yml",
     "README.md",
-    "LICENSE"
+    "CHANGELOG.md",
+    "locales",
+    "assets",
+    "LICENSE",
+    "BUILD-INFO.json"
   ],
+  "dependencies": {
+    "@deepseek-ai/schemastery": "^3.19.0",
+    "js-yaml": "^4.1.0"
+  },
   "dsh": {
     "bundle": {
       "patch": "./cordis.patch.yml"
@@ -48,7 +61,8 @@
     }
   },
   "engines": {
-    "node": ">=20"
+    "node": ">=24.9.0",
+    "dsh": "^0.2.2-rc.5 || ^0.2.3-alpha.3"
   },
   "license": "MIT"
 }

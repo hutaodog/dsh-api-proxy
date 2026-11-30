@@ -36,6 +36,11 @@ release-notes.md
 # 公开发布的构建产物（scripts/build-public.mjs 的输出）
 .build-public/
 .build-public-git/
+.build-tools/
+.verify-*/
+verify/.tmp/
+artifacts/
+*.tgz
 
 # 千万别把订阅地址提交上来
 .env

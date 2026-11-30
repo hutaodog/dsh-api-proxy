@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "API proxy",
+    "description": "Run a local mihomo core for selected API domains, with automatic or fixed node selection and optional Nano upstreams. Configure it in Settings → API 代理; the settings panel is currently in Chinese."
+  }
+}
